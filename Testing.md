@@ -62,4 +62,5 @@ Unit testing is the case where we test small pieces of code. The following are t
 
 ## Screenshot of Tests Passing
 
-<img width="1000" alt="image" src=" https://github.com/maazshaik/chat_app/blob/test_cases/Screen%20Shot%202022-04-14%20at%202.22.56%20PM.png">
+<img width="1439" alt="image" src="https://user-images.githubusercontent.com/89721005/163523027-d5864eaa-357f-4040-9f7e-4c2a9594e0a8.png">
+

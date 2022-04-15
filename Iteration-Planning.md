@@ -34,7 +34,7 @@ During this iteration we revisited the work completed in the earlier iterations 
 
 **Projected Velocity:** 20 points. 
 
-During this iteration we plan to revisiting the work completed in the earlier iterations and work on anything that is pending before moving ahead with the user stories assigned to this week. Also, during this iteration will work on creating unit tests for the entire code and set up a CI/CD pipeline.  We predict all the user stories to be completed by the individuals. We have assigned more points than previous week during this iteration as the work being done in this iteration has more weightage for the project rubric. At this rate, we will finish our current tasks in the week of April 24- April 27. 
+During this iteration we plan to revisiting the work completed in the earlier iterations and work on anything that is pending before moving ahead with the user stories assigned to this week. Also, during this iteration will work on creating unit tests for the entire code and set up a CI/CD pipeline and also work on the presentation. We predict all the user stories to be completed by the individuals. We have assigned more points than previous week during this iteration as the work being done in this iteration has more weightage for the project rubric. At this rate, we will finish our current tasks in the week of April 24- April 27. 
 
 ## Iteration 5: 
 
@@ -44,5 +44,4 @@ During this iteration we plan to revisiting the work completed in the earlier it
 
 **Projected Velocity:** 10 points. 
 
-During this iteration we plan to revisiting the work completed in the earlier iterations and work on anything that is pending before moving ahead with the user stories assigned to this week. 
-Also, during this iteration will work on completing any pending work and make improvements to our project along with working on the presentation. We predict all the user stories to be completed by the  individuals. At this rate, we will finish our current tasks in the week of April 24- April 27. 
+During this iteration we plan to revisiting the work completed in the earlier iterations and work on anything that is pending before moving ahead with the user stories assigned to this week. Also, during this iteration will work on completing any pending work and make improvements to our project. We predict all the user stories to be completed by the  individuals. At this rate, we will finish our current tasks in the week of April 24- April 27. 

@@ -24,7 +24,7 @@ Since we have completed the user stories assigned for previous iteration success
 
 **Projected Velocity:** 20 points. 
 
-During this iteration we revisited the work completed in the earlier iterations and worked on migrating deployment from Heroku to GCP due to limitations with Heroku. During this iteration we worked on establishing a two way concurrent communication and authenticate user data along with a bit of improvement on the front end. And had the user able to publish messages and receive messages sent by the publisher. For our projected velocity for iteration 3, we believe we are closer to 18 points than 15 points, so we have estimated around 20 points. All the user stories are completed by the individuals. At this rate, we will finish our current tasks in the week of April 17-April 21. 
+During this iteration we revisited the work completed in the earlier iterations and worked on migrating deployment from Heroku to GKE due to limitations with Heroku. During this iteration we worked on establishing a two way concurrent communication and authenticate user data along with a bit of improvement on the front end. And had the user able to publish messages and receive messages sent by the publisher. For our projected velocity for iteration 3, we believe we are closer to 18 points than 15 points, so we have estimated around 20 points. All the user stories are completed by the individuals. At this rate, we will finish our current tasks in the week of April 17-April 21. 
 
 ## Iteration 4: 
 

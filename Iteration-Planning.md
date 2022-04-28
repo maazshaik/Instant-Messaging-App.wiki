@@ -34,14 +34,14 @@ During this iteration we revisited the work completed in the earlier iterations 
 
 **Projected Velocity:** 20 points. 
 
-During this iteration we plan to revisiting the work completed in the earlier iterations and work on anything that is pending before moving ahead with the user stories assigned to this week. Also, during this iteration will work on creating unit tests for the entire code and set up a CI/CD pipeline and also work on the presentation. We predict all the user stories to be completed by the individuals. We have assigned more points than previous week during this iteration as the work being done in this iteration has more weightage for the project rubric. At this rate, we will finish our current tasks in the week of April 24- April 27. 
+During this iteration we revisited the work completed in the earlier iterations and fixed the issues while deploying the entire applicatoin Also, during this iteration we worked on creating unit tests for the entire code and set up a CI/CD pipeline and also made the presentation. All the user stories are completed by the individuals. We have assigned more points than previous week during this iteration as the work being done in this iteration has more weightage for the project rubric. At this rate, we will finish our current tasks in the week of April 24- April 27. 
 
 ## Iteration 5: 
 
-**Actual velocity of iteration 4:** 0 points. 
+**Actual velocity of iteration 4:** 20 points. 
 
-**Current Velocity:** 0 points.
+**Current Velocity:** 20 points.
 
-**Projected Velocity:** 10 points. 
+**Projected Velocity:** 9 points. 
 
-During this iteration we plan to revisiting the work completed in the earlier iterations and work on anything that is pending before moving ahead with the user stories assigned to this week. Also, during this iteration will work on completing any pending work and make improvements to our project. We predict all the user stories to be completed by the  individuals. At this rate, we will finish our current tasks in the week of April 24- April 27. 
+During this iteration we were done with the application. We added analyser. Also, we add monitoring using an endpoint to check the postgre sql db status and verified all the A level rubric requirements were satisfied. Showed the demo of our application to Ravi and with this everything we planned to do for this semester is successfully completed. 
